@@ -84,7 +84,7 @@
   }
 
   function renderGallery(images, title, options = {}) {
-    const minCount = options.allowSingle ? 1 : 2;
+    const minCount = options.allowSingle || (images && images.length === 1) ? 1 : 2;
     if (!images || images.length < minCount) return "";
 
     const isCertificate = Boolean(options.isCertificate);
@@ -95,7 +95,8 @@
       )
       .join("");
 
-    return `<div class="blog-detail__gallery${isCertificate ? " blog-detail__gallery--certificate" : ""}">${slides}</div>`;
+    const single = !isCertificate && images.length === 1 ? " blog-detail__gallery--single" : "";
+    return `<div class="blog-detail__gallery${isCertificate ? " blog-detail__gallery--certificate" : ""}${single}">${slides}</div>`;
   }
 
   function renderMedia(post) {

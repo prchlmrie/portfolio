@@ -4,6 +4,49 @@
  */
 window.BLOG_POSTS = [
   {
+    slug: "it-skills-olympics-2026",
+    title: "15th IT Skills Olympics",
+    date: "2026-11-04",
+    category: "programming",
+    outcome: "Participant",
+    organizer: "University of Makati",
+    role: "Database Programming",
+    excerpt:
+      "Competed in Database Programming at the 15th IT Skills Olympics, held at the University of Makati. I didn't win, but I had fun and saw what it's like to compete with universities across Luzon.",
+    cover: "images/blog/itskills/a2f25e2f-da8f-4894-99f6-5aa2e12fc903.jpg",
+    gallery: [
+      "images/blog/itskills/a2f25e2f-da8f-4894-99f6-5aa2e12fc903.jpg"
+    ],
+    tags: ["Database", "IT Skills Olympics", "Luzon"],
+    contributions: [
+      "Competed in Database Programming at the 15th IT Skills Olympics on November 4, 2026, held at the University of Makati.",
+      "Represented Lyceum of the Philippines University – Cavite against students from universities across Luzon.",
+      "Didn't win, but had fun and got a real feel for competing beyond my own campus."
+    ]
+  },
+  {
+    slug: "wordpress-manila-meetup-2026",
+    title: "WordPress Manila Meetup: The Website is Live but Are You Legally Protected?",
+    date: "2026-07-25",
+    category: "event",
+    outcome: "Attendee",
+    organizer: "WordPress Manila",
+    excerpt:
+      "Attended a WordPress Manila meetup in July 2026, invited by my OJT supervisor, who spoke on staying legally protected after a website goes live.",
+    cover: "images/blog/wordpress/1785064553651.jpg",
+    gallery: [
+      "images/blog/wordpress/1785064553651.jpg",
+      "images/blog/wordpress/IMG20260725122541.jpg",
+      "images/blog/wordpress/IMG20260725122102.jpg"
+    ],
+    tags: ["WordPress", "Meetup", "Manila"],
+    contributions: [
+      "Joined the WordPress Manila meetup in July 2026 after an invite from my OJT supervisor.",
+      "My supervisor was one of the speakers, presenting \"The Website is Live but Are You Legally Protected?\" — the legal side of shipping a website that is already live.",
+      "Spent the meetup with the local WordPress community: talks, conversation, and a table of meetup stickers."
+    ]
+  },
+  {
     slug: "isite-ai-hackathon-2026",
     title: "iSite AI Hackathon",
     date: "2026-05-01",

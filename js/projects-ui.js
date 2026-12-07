@@ -781,9 +781,10 @@
 
     if (src) {
       const alt = media.alt || `${project.title} project preview`;
+      const fitClass = media.fit === "contain" ? " featured-project__animation--contain" : "";
       const imageHtml = `
           <img
-            class="featured-project__animation"
+            class="featured-project__animation${fitClass}"
             src="${escapeHtml(src)}"
             alt="${escapeHtml(alt)}"
             width="${FEATURED_MEDIA_WIDTH}"

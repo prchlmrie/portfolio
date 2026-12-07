@@ -1020,6 +1020,11 @@ body.case-study-open {
   background: transparent;
 }
 
+.featured-project__animation.featured-project__animation--contain {
+  object-fit: contain;
+  background: #141418;
+}
+
 .featured-project__showcase .featured-project__slider {
   aspect-ratio: unset;
   background: transparent;

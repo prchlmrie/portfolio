@@ -447,9 +447,24 @@
 }
 
 @media (min-width: 640px) {
-  .blog-detail__gallery:not(.blog-detail__gallery--certificate) {
+  .blog-detail__gallery:not(.blog-detail__gallery--certificate):not(.blog-detail__gallery--single) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
+
+.blog-detail__gallery.blog-detail__gallery--single {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
+.blog-detail__gallery--single img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 32rem;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: transparent;
 }
 
 @keyframes blogDetailIn {
